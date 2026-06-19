@@ -1,0 +1,11 @@
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+*.hprof
+
+# Keep your real API key private.
+# If you add NEWS_API_KEY in gradle.properties, remove it before uploading publicly.
